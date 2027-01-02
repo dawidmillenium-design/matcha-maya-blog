@@ -1,0 +1,322 @@
+{
+  "source_repository": "dawidmillenium-design/coworking",
+  "source_commit": "e912da3699b04a55cdb150f95090afe81c5b73ce",
+  "base_commit": "58e9327125b9364b041ea6b65ab30c7a11901927",
+  "unique_planners_total": 213,
+  "source_coverage_before": 62,
+  "source_coverage_after": 82,
+  "gaps_remaining": 131,
+  "region_coverage": {
+    "africa.html": {
+      "linked_planners": 16,
+      "with_operator_leads_before": 3,
+      "with_operator_leads_after": 6
+    },
+    "central-asia.html": {
+      "linked_planners": 6,
+      "with_operator_leads_before": 0,
+      "with_operator_leads_after": 0
+    },
+    "east-asia.html": {
+      "linked_planners": 10,
+      "with_operator_leads_before": 5,
+      "with_operator_leads_after": 8
+    },
+    "europe.html": {
+      "linked_planners": 35,
+      "with_operator_leads_before": 19,
+      "with_operator_leads_after": 20
+    },
+    "latin-america.html": {
+      "linked_planners": 28,
+      "with_operator_leads_before": 7,
+      "with_operator_leads_after": 10
+    },
+    "middle-east.html": {
+      "linked_planners": 12,
+      "with_operator_leads_before": 2,
+      "with_operator_leads_after": 4
+    },
+    "north-america.html": {
+      "linked_planners": 51,
+      "with_operator_leads_before": 11,
+      "with_operator_leads_after": 15
+    },
+    "oceania.html": {
+      "linked_planners": 7,
+      "with_operator_leads_before": 2,
+      "with_operator_leads_after": 3
+    },
+    "south-america.html": {
+      "linked_planners": 13,
+      "with_operator_leads_before": 6,
+      "with_operator_leads_after": 7
+    },
+    "south-asia.html": {
+      "linked_planners": 9,
+      "with_operator_leads_before": 6,
+      "with_operator_leads_after": 8
+    },
+    "southeast-asia.html": {
+      "linked_planners": 9,
+      "with_operator_leads_before": 7,
+      "with_operator_leads_after": 7
+    },
+    "uk-eastern-europe.html": {
+      "linked_planners": 33,
+      "with_operator_leads_before": 5,
+      "with_operator_leads_after": 7
+    },
+    "western-europe.html": {
+      "linked_planners": 36,
+      "with_operator_leads_before": 7,
+      "with_operator_leads_after": 10
+    }
+  },
+  "source_packs": [
+    {
+      "path": "beijing-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.cn/en-US/building/yingkezhongxin/",
+        "https://www.wework.cn/en-US/building/wangjingjie/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/beijing.json",
+      "source_pack_sha256": "686dc66ff57da2ca6266cadd49ba172db6bc02c6188df5e8c02686dc70c14b0e",
+      "planner_question": "For a fixed meeting, compare measured routes from your lodging to Sanlitun and Wangjing. Ask whether either location will accept an individual traveller for one day, and whether building registration affects when you could begin work."
+    },
+    {
+      "path": "birmingham-coworking-guide.html",
+      "primary_source_urls": [
+        "https://thejointworks.com/workspaces/",
+        "https://www.spacemade.co/locations/birmingham/10x-at-10-brindleyplace/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/birmingham.json",
+      "source_pack_sha256": "be1958012c285f27030aebda2ad40c919570236711e85a405597870f7912af18",
+      "planner_question": "Use the Jewellery Quarter and Brindleyplace addresses to measure your total return route. Check whether the day-pass hours cover the converted meeting and whether the seat reservation includes a private place for a video call."
+    },
+    {
+      "path": "bogota-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/buildings/calle-26-92-32--bogota",
+        "https://www.wework.com/buildings/calle-81-11-08--bogota"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/bogota.json",
+      "source_pack_sha256": "3485936c8029d25bb6108220b544a40079b320e041567c7bf6b5337eb14278a6",
+      "planner_question": "Check both branches for access on your intended local date before comparing the western Fontibón trip with El Retiro. Ask whether the converted call could run outside staffed reception and what a meeting room would add to the desk cost."
+    },
+    {
+      "path": "cairo-coworking-guide.html",
+      "primary_source_urls": [
+        "https://consoleya.com/workspaces",
+        "https://www.newcubecoworking.com/shared-space"
+      ],
+      "additional_operator_source_urls": [
+        "https://www.newcubecoworking.com/contact-us"
+      ],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/cairo.json",
+      "source_pack_sha256": "487d3f7a335a06340a9e1a4c9e6a25df1e7f43e3629ea8f1cb77fab3dd99612b",
+      "planner_question": "Compare a café-only pass with a whole-building or desk pass only if each meets your need for power and calls. Confirm whether your intended dates require app registration or advance booking, and include the return fare to Abdeen or Heliopolis in the calculation."
+    },
+    {
+      "path": "casablanca-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.commons.work/casablanca/zerktouni",
+        "https://mow.ma/book-a-tour/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/casablanca.json",
+      "source_pack_sha256": "a70b50fc6392fc741d630378c188ca97086a18b69285d5c87c663efac2adca0d",
+      "planner_question": "Request a written visitor quote and access window from Commons, then confirm whether Mow’s inquiry can be made into a specific short-stay reservation. A tour request is not itself a paid desk reservation; compare the appropriate product and current terms."
+    },
+    {
+      "path": "essen-coworking-guide.html",
+      "primary_source_urls": [
+        "https://rivvers.de/essen/coworking-space-essen-lindenallee/",
+        "https://rivvers.de/essen/coworking-space-essen-ruettenscheid/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/essen.json",
+      "source_pack_sha256": "00467053b041109600e6a1135d296276b1939b90240a3353668474444028ee5f",
+      "planner_question": "Ask about the actual visitor entry and bell/reception procedure at each site, especially if the converted meeting finishes near the end of staffed hours. Compare the separate routes to the city centre and Rüttenscheid rather than assuming one brand means interchangeable access."
+    },
+    {
+      "path": "guadalajara-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/buildings/midtown-jalisco--guadalajara",
+        "https://www.wework.com/buildings/avenida-de-las-americas-1254--guadalajara"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/guadalajara.json",
+      "source_pack_sha256": "066d5ad76d52f05532436cc2e9d72911f76c95fbbb48cfdfe1075cdb09f2cc3b",
+      "planner_question": "Before comparing these branches, request a written day quote from Midtown and ask whether the Américas location has a short-stay option at all. If it requires a longer commitment, compare only comparable, eligible periods and actual planned workdays."
+    },
+    {
+      "path": "guangzhou-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.cn/en-US/building/neo-metropolis/",
+        "https://www.wework.cn/en-US/building/yuexiujinrong/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/guangzhou.json",
+      "source_pack_sha256": "c111c3eda8d1103ce349968f1c76be27c44a696f2f8fd8a7c97a3424ec5b662b",
+      "planner_question": "Use the Ximenkou and Zhujiang New Town locations for separate travel scenarios; budget actual building-entry and elevator time in addition to transport. Ask whether your short stay qualifies for access and how a private call would be priced."
+    },
+    {
+      "path": "houston-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/buildings/galleria-office-tower-i--houston--TX",
+        "https://www.thecannon.com/downtown-houston"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/houston.json",
+      "source_pack_sha256": "28c031545df677966de25e0c894ae48aebde044bdc53961636ed791a06003d94",
+      "planner_question": "Test complete return fares and one-way travel time to the Galleria and Downtown locations from your own Houston accommodation. For a call-heavy day, confirm whether the visitor pass includes a suitable call area or whether a meeting-room charge is separate."
+    },
+    {
+      "path": "hyderabad-coworking-guide.html",
+      "primary_source_urls": [
+        "https://wework.co.in/hyderabad/hitec-city/phoenix-h10/",
+        "https://wework.co.in/hyderabad/madhapur/raheja-mindspace/"
+      ],
+      "additional_operator_source_urls": [
+        "https://wework.co.in/workspaces/on-demand/day-pass/hyderabad/"
+      ],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/hyderabad.json",
+      "source_pack_sha256": "88f65b15029c1eba98a111a3bccf95eb50029459699767c392f1efa896ddae50",
+      "planner_question": "For a HITEC City work session, confirm the specific building, visitor requirements and the call room or desk product separately. Compare a centre-specific quote and the actual assessed route costs to Phoenix H10 and Raheja Mindspace; both may differ by the day."
+    },
+    {
+      "path": "jeddah-coworking-guide.html",
+      "primary_source_urls": [
+        "https://the-space.me/tasheel",
+        "https://www.servcorp.com.sa/en/coworking/locations/jeddah/al-murjanah-tower/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/jeddah.json",
+      "source_pack_sha256": "b40d3c384952b0f278f2d596722664b79e0d1c89b9013226483b08634ba78a85",
+      "planner_question": "Ask both branches about occasional short-stay access, the permitted visitor entry window and the actual inclusive quote before comparing local meeting times. If a branch only offers a monthly plan, calculate the effective daily total only for confirmed usable workdays."
+    },
+    {
+      "path": "johannesburg-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.workshop17.co.za/firestation",
+        "https://www.workshop17.co.za/hyde-park-corner"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/johannesburg.json",
+      "source_pack_sha256": "d2ee1e2b583f5b5f5abdfc682e46dedeaaf645b7c777bdb221cab4d674024954",
+      "planner_question": "Treat Rosebank and Hyde Park Corner as separate measured journeys. Establish whether each location sells entry for your short stay and how the quoted product handles calls before comparing desk costs and commute time."
+    },
+    {
+      "path": "kolkata-coworking-guide.html",
+      "primary_source_urls": [
+        "https://beatblob.com/daypass",
+        "https://www.regus.com/en/in/4949"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/kolkata.json",
+      "source_pack_sha256": "a71cddc04e717e71d640f022a63e7dc61fccf943325a49f31c934b4ebe04f970",
+      "planner_question": "Ask Blob for a date-specific inclusive desk quote and Regus whether a comparable single-day product exists. Compare only eligible options and the actual Golaghata Road and Salt Lake return routes rather than using a membership price as daily access."
+    },
+    {
+      "path": "manchester-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/en-GB/buildings/one-st-peter-s-square--manchester",
+        "https://www.wework.com/buildings/dalton-place--manchester"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/manchester.json",
+      "source_pack_sha256": "a7768239d265c7e2997ff327433871dcce864ba9ff153162d45bbdc2547f9c60",
+      "planner_question": "Compare your real Manchester trip to each entrance, including any wait for guest registration. If you have a long call, ask what booking or room is needed and include that confirmed fee in the desk quote for a fair comparison."
+    },
+    {
+      "path": "melbourne-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/en-GB/buildings/120-spencer-st--melbourne",
+        "https://www.wework.com/buildings/222-exhibition-st--melbourne"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/melbourne.json",
+      "source_pack_sha256": "0b44134414c934633d0c7440fd82c3308cd8896e2c7a9b78284ef709571e0d55",
+      "planner_question": "Use the actual local meeting date, including a possible overnight UTC rollover, when requesting both desk quotes. Compare measured travel to Southern Cross and Parliament, building-entry time and the confirmed visitor booking window; request a separate call-room quote if needed."
+    },
+    {
+      "path": "miami-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/buildings/brickell-city-centre--miami--FL",
+        "https://www.wework.com/buildings/wynwood-garage--miami--FL"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/miami.json",
+      "source_pack_sha256": "9667568283045819f1a91220cf7d45d03261768c46f2e3226ce8ce1050d67584",
+      "planner_question": "Compare the actual journey from your accommodation to Brickell or Wynwood, and check whether your confirmed call time overlaps the visitor entry window. A quiet library listing does not establish that a confidential video call is allowed there."
+    },
+    {
+      "path": "milan-coworking-guide.html",
+      "primary_source_urls": [
+        "https://yoroom.it/en/soluzione/daily-coworking/",
+        "https://waospaces.it/coworking/en/locations/isola"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/milan.json",
+      "source_pack_sha256": "70605dd1b395df1b61d250cb7819474e7a79d062d54b8a956ffb82db367519f6",
+      "planner_question": "For a short scheduled call, ask whether YoRoom’s shorter products cover the work session you need, including overrun. Compare with the WAO daily desk price only using confirmed eligible access and the same number of workdays; do not assume extended member access."
+    },
+    {
+      "path": "monterrey-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.com/buildings/calle-washington-1400--monterrey",
+        "https://www.wework.com/buildings/avenida-constitucion-2050--monterrey"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/monterrey.json",
+      "source_pack_sha256": "502a2b481f88d8b5498ae8257c751c9abda615769cd87ca5decf5a77ff3692c4",
+      "planner_question": "Verify the exact visitor entrance of the Constitución-named branch before measuring that route, and ask if one-off access is possible. Compare the actual day desk quote and return fare against Calle Washington only after both terms are known."
+    },
+    {
+      "path": "riyadh-coworking-guide.html",
+      "primary_source_urls": [
+        "https://the-space.me/alia-plaza",
+        "https://www.servcorp.com.sa/en/coworking/locations/riyadh/al-akaria-plaza/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/riyadh.json",
+      "source_pack_sha256": "5fde9af25dbbcc39863485c78c099e365b3d94acdd26b6be28fce85934ee3f93",
+      "planner_question": "Translate the fixed UTC call first, then ask each branch whether your exact workday and short-stay access are available. Do not assume extended hours included in a membership package apply to visitors; include a room fee only if required."
+    },
+    {
+      "path": "shanghai-coworking-guide.html",
+      "primary_source_urls": [
+        "https://www.wework.cn/en-US/building/shanghai-plaza/",
+        "https://www.wework.cn/en-US/building/weihailu/"
+      ],
+      "additional_operator_source_urls": [],
+      "checked_date": "2027-01-02",
+      "source_pack_path": ".github/venue-source-packs/phase29/shanghai.json",
+      "source_pack_sha256": "3d644b13aead6ab5f5476b4f52e465c95916ac94d4022c93ed0d78a505faf995",
+      "planner_question": "Compare the two addresses from your actual accommodation. First ask both locations if individual short-stay use is available rather than assuming the advertised enterprise access is open to all travellers. Enter no daily desk cost until an eligible quote is confirmed."
+    }
+  ]
+}
