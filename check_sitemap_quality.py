@@ -53,3 +53,22 @@ if set(paths)-dist.keys():errors.append(('unreachable',list(set(paths)-dist.keys
 print('Sitemap',len(paths),'H1',h1,'assets',len(assets),'region city coverage',len(reg),'max depth',max(dist.values()),'errors',errors[:20],len(errors),'dupe titles',sum(v>1 for v in titles.values()),'dupe desc',sum(v>1 for v in descs.values()))
 print('Duplicate titles',[x for x,v in titles.items() if v>1],'Duplicate descriptions',[x for x,v in descs.items() if v>1])
 assert not errors and all(v==1 for v in titles.values()) and all(v==1 for v in descs.values())
+
+# Enforce the versioned per-page lastmod ledger; editors must regenerate after
+# changing any selected page. No file mtimes or blanket build-date refresh.
+from hashlib import sha256
+from datetime import datetime, timezone
+ledger_path = Path('.github/sitemap-page-fingerprints.json')
+assert ledger_path.is_file(), 'Missing sitemap fingerprint ledger'
+ledger = json.loads(ledger_path.read_text(encoding='utf-8'))['pages']
+assert set(ledger) == set(paths), 'Fingerprint manifest membership differs from sitemap'
+dates = {e.findtext('{*}loc'):e.findtext('{*}lastmod') for e in etree.parse('sitemap.xml').getroot()}
+for name, url in paths.items():
+    row = ledger[name]
+    assert row['sha256'] == sha256(Path(name).read_bytes()).hexdigest(), f'Stale page hash: {name}; run generate_sitemap.py'
+    assert dates[url] == row['lastmod'], f'Sitemap/ledger lastmod mismatch: {name}'
+    stamp = datetime.fromisoformat(row['lastmod'].replace('Z', '+00:00'))
+    if stamp.tzinfo is None:
+        stamp = stamp.replace(tzinfo=timezone.utc)
+    assert stamp <= datetime.now(timezone.utc), f'Future lastmod: {name}'
+print('Lastmod ledger passed:', len(ledger), 'pages')
