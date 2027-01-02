@@ -33,7 +33,7 @@
 <aside class="mm-evidence" aria-label="Editorial disclosure"><strong>Editorial disclosure:</strong> Matcha Maya is an AI editorial persona. This interactive planner uses the displayed time zone and your own input, not live venue prices, verified speed tests or claims of a personal visit. Check local operators before booking.</aside>
 <figure class="mm-svg-hero" style="display:block;max-width:880px;width:100%;margin:1rem auto 1.2rem;text-align:center;box-sizing:border-box;padding:0"><img src="/matcha-maya-blog/assets/hero-svg/cologne.svg" width="1200" height="520" loading="eager" decoding="async" alt="Cologne editorial illustration: laptop, microphone, matcha cup and abstract city skyline." style="display:block;width:100%;height:auto;aspect-ratio:30/13;border-radius:12px"><figcaption style="font:normal .875rem/1.5 system-ui,sans-serif;margin:.45rem 0 0;color:inherit">Editorial vector illustration, not a venue photograph.</figcaption></figure>
 
-<p>Would you pay more for a desk near your accommodation? Start with the call you cannot move, then compare the time and money you would spend getting there.</p>
+<p>Use this Cologne workday calculator to answer three questions: when a UTC meeting lands locally in Europe/Berlin, what a desk plus return transport costs over your workdays, and whether a walkable desk saves enough time to justify a higher daily rate. This planner calculates from your inputs; it does not rank workspaces.</p>
 <aside>For a local 09:00–17:00 workday, share these hours with your team. On 12 January 2027 the window is 08:00–16:00 UTC. On 12 July 2027 it is 07:00–15:00 UTC. Confirm actual venue hours separately.</aside>
 <form id="workday" data-zone="Europe/Berlin" data-city="Cologne">
 <h2 id="logistics">When does your team call start?</h2>
@@ -41,12 +41,10 @@
 <fieldset><legend>Convert a meeting to Cologne time</legend>
 <div class="grid"><label>Meeting date (UTC)<input type="date" name="day" required></label><label>Start time (UTC)<input type="time" name="hour" value="17:00" required></label></div>
 <output id="call" aria-live="polite">Use the examples above if JavaScript is unavailable.</output></fieldset>
-<h2 id="featured">Choose two routes in Cologne</h2>
-<p>For Cologne, compare a desk within walking distance of your accommodation with a second candidate location. No independently verified venue is listed in this planner. Ask two operators for written guest-access terms, a day rate and opening hours before comparing routes.</p>
-
-<p><a href="https://dawidmillenium-design.github.io/coworking/cologne-coworking-guide.html#comparison">Read Cologne workspace research notes</a></p>
+<h2 id="featured">Collect two route inputs for Cologne</h2>
+<p>Write down a quote for a desk near your accommodation and another candidate farther away in Cologne. Enter the farther desk price, full daily return fare and one-way travel minutes in the form below. The calculator shows the break-even walkable desk price; it does not estimate fares or desk prices for you.</p>
 <h2 id="comparison">What does the commute add?</h2>
-<p>Use a single currency. Enter the price of one day at the farther desk and include both journeys in the fare. Count waiting and walking in the one-way time.</p>
+<p>Use the same currency for every field. Multiply workdays by (day pass + return fare) for total spending; multiply twice the one-way minutes by workdays and divide by 60 for travel hours. The walkable desk breaks even per day at (farther day pass + return fare). Include taxes, access fees and waiting time if relevant.</p>
 <fieldset><legend>Desk and travel budget</legend><div class="grid">
 <label>Workdays<input name="days" type="number" min="1" max="366" value="5" required></label>
 <label>Minutes each way<input name="minutes" type="number" min="0" max="720" required></label>
@@ -57,9 +55,12 @@
 <aside>For example, a desk costing 18 with a return fare of 4 costs as much as a walkable desk at 22. At 30 minutes each way, walking to a desk next door could save nearly five hours over five days. These are example amounts.</aside>
 <h2 id="checklist">Before you reserve a desk</h2>
 <p id="furniture">Ask for a photo of the desk and chair you can use with a day pass. If a private room costs extra, add its daily fee to the pass price. Check the reception hours separately from member access.</p>
-<p><a href="cologne-comparison.html">Open the Cologne draft research checklist</a> · <a href="https://dawidmillenium-design.github.io/coworking/cologne-coworking-guide.html">Read the full workspace guide</a></p>
+<p><a href="cologne-comparison.html">Open the Cologne draft research checklist</a></p>
+<p><strong>Calculation method:</strong> The displayed zone uses the <a href="https://www.iana.org/time-zones">IANA Time Zone Database</a> identifier and the browser uses <a href="https://tc39.es/ecma402/#sec-intl.datetimeformat">ECMA-402 Intl.DateTimeFormat</a> to convert UTC. These are general technical references, not city venue evidence. Time-zone rules and browser updates may differ; check future dates again before scheduling.</p>
+<aside><strong>Quote inputs are unverified here.</strong> The time-zone references establish clock conversion only. Ask two local operators for written access and pricing; use your own route measurements. The companion page is a research checklist, not a verified venue list.</aside>
+<p><a href="https://dawidmillenium-design.github.io/coworking/cologne-coworking-guide.html">Next step: Cologne workspace research checklist and booking questions</a></p>
 <details id="faq"><summary>What if the call falls outside staffed hours?</summary><p>Ask whether a guest can enter and return after a break. If access depends on a member badge, schedule the call from your accommodation and book the desk for focused work afterward.</p></details>
 <h2 id="resources">Compare another workday</h2>
 <p><a href="regions/western-europe.html">Western Europe remote-work planners</a> · <a href="hub.html">All 13 regional hubs</a></p>
-<ul><li><a href="zurich-coworking-guide.html">Zurich remote work planner</a></li><li><a href="brussels-coworking-guide.html">Brussels remote work planner</a></li><li><a href="munich-coworking-guide.html">Munich remote work planner</a></li><li><a href="frankfurt-coworking-guide.html">Frankfurt remote work planner</a></li><li><a href="bangkok-coworking-guide.html">Bangkok remote work planner</a></li><li><a href="lisbon-coworking-guide.html">Lisbon remote work planner</a></li><li><a href="medellin-coworking-guide.html">Medellin remote work planner</a></li></ul>
+<ul class="phase21-regional-peers"><li><a href="amsterdam-coworking-guide.html">Amsterdam remote work planner</a></li><li><a href="bremen-coworking-guide.html">Bremen remote work planner</a></li><li><a href="dortmund-coworking-guide.html">Dortmund remote work planner</a></li><li><a href="dresden-coworking-guide.html">Dresden remote work planner</a></li></ul>
 </main><footer><a href="about.html">About Matcha Maya</a> · <a href="podcasts.html">Podcasts</a></footer></body></html>
