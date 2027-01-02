@@ -353,16 +353,16 @@
       "sha256": "ff25479d9360cf34a646ccf1cc72d4a5d9a36be754a7d740ab4a48ca3dd663e4"
     },
     "hub.html": {
-      "lastmod": "2027-01-02T10:55:17Z",
-      "sha256": "75b9b93f4baca55fef56503e42fced4982c3a8efdf058153d6e0e5bd10860cce"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "f8ea0d64204588a565c07cd4f2756b52dfa438fcc370dea32ed4cd27e89fe781"
     },
     "hyderabad-coworking-guide.html": {
       "lastmod": "2027-01-02T10:55:17Z",
       "sha256": "9769dab85fea7de66f062473f1873923de14ea463d8d9d5d26a5f8cc1b625e00"
     },
     "index.html": {
-      "lastmod": "2027-01-02T10:55:17Z",
-      "sha256": "03d40c0a2535e168fbaf703b1d404803b5ea8a821fd6371b14857dd2fb00b536"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "fafbfc95baf50b3aa0ac94bc4fddff99d259ce36c7c7d096522f86fecab6756f"
     },
     "index2.html": {
       "lastmod": "2027-01-02T02:38:47Z",
@@ -685,56 +685,56 @@
       "sha256": "370e002fb404dca3652759d9de81322edcabb9e877219f01df9078de24825a9e"
     },
     "regions/africa.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "fa92dd91866df95d131ec0ecf40393857edf9f671db613b820a3e8db0b1b90af"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "dd0508fa39332af1a9b0bdb672e6435ffb41ceae88f4bf4bb2e2dd913571828b"
     },
     "regions/central-asia.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "7dbe35bb2f50b030e10ce003cf7ecc509c15b8042e34a13e73f9bb3cb7391c65"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "69498a4d3f2c38b8a1c336ee3ae019eb1b14f6f041d02d7f39bf332748d64214"
     },
     "regions/east-asia.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "09346b229c35bdf2d8adee53df32118e15035d58cb302560e3da49a33d4af43d"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "21bcc4e4e7fa7486b128d434e48ed225f345459bc6e8f31559e014b9c3b0549a"
     },
     "regions/europe.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "c69614a9f6c2dccbf13017ddeac3ba1d0eebdb5e1163c24660a24f6fd3a44c60"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "060c941691d0274d4a0fcc0bf0284c153499d1776c5957640861d4625cdc602e"
     },
     "regions/latin-america.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "e2c4dbeb8c1b12cbf74e32143391236547a64e8117282e2ca9d34c6cfac23213"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "775dc3765b6dbebf2386dbe3f29a7eff9228c511d70f186406c0ceb82c618354"
     },
     "regions/middle-east.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "cd9a23aa39c1ae6a831585def9fc1759182b724d0379faefc3fd183f59f79a01"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "47eb0d1766f4754994cab70b7b2f194aab80a63a04bb6f75138366f9f39df33f"
     },
     "regions/north-america.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "67325df298caa8a355ecd2686dc078807e1bb03eee10be8833661457d5cc8b5b"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "0f1262d77eaf71ec9a92d46b018ad4d518a8123667691cd0bc602d4729261df9"
     },
     "regions/oceania.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "26458985f99d121042f92f509d7c550623288c6b555977a435dc9d7805feaf97"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "3bac5a9cf9a74071038746f265510a3ed1de71d4ccd6fb4946de294250bd1609"
     },
     "regions/south-america.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "55d9dac5cf659fafb84428291c8a3939a1bce427abc7a4737e27747595ee7bb7"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "9766108fc4c373a0476b941374cffeee33e0db61ab23d70f87505cc2959ff89b"
     },
     "regions/south-asia.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "d55ff9fd01ca3bb3132c719b5541de4c19d6025695e519f5371303d8f5ecaa2c"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "a220b0f71045ef55f71a9e81890d8f5fd6a0dd582f62a18065a66d32365a790b"
     },
     "regions/southeast-asia.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "44fdd1620a54565f1e7af39ec9cb8e250d16a60fb6753ea9fbdd200214ecdc11"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "8b901d3a86add71c72feed34c6c0aefb2b685d985a849ca53c30a2339cdce235"
     },
     "regions/uk-eastern-europe.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "e95596aa590527a5dac8c32db34696a53172513493f05b8529b23ce5e5c3ad54"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "f48cd27a005d8c09f3cbe2695b54d4c9c9fa44793775c99a7b2e9592288339ef"
     },
     "regions/western-europe.html": {
-      "lastmod": "2027-01-02",
-      "sha256": "57720a590eb90fc2d9a30d58920cbee475dc651998c610e0bcfcd11a3bc43833"
+      "lastmod": "2027-01-02T11:03:35Z",
+      "sha256": "8989e1236038b4e98a527e641ab0e9740fa8d186b83b6c981e160e353d14c3ec"
     },
     "reykjavik-coworking-guide.html": {
       "lastmod": "2027-01-02T02:38:47Z",
