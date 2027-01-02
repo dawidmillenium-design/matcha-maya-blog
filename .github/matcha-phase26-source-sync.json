@@ -1,0 +1,206 @@
+[
+  {
+    "path": "athens-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.stonesoup.io/day-pass/",
+      "https://pi55.com/service/coworking/"
+    ],
+    "additional_address_source_urls": [
+      "https://pi55.com/contact/"
+    ],
+    "checked_date": "2027-01-02",
+    "planner_question": "For a brief client meeting, ask each venue whether a half-day pass covers your actual local meeting time. If the first option provides only a full-day quote, compare the full cost rather than assuming a half-day discount. Confirm whether VAT and any room charge are included."
+  },
+  {
+    "path": "austin-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.wework.com/buildings/600-congress-ave--austin--TX",
+      "https://www.wework.com/buildings/the-domain--austin--TX"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Use the downtown and North Austin addresses as two separate commute scenarios. Measure return fare and one-way minutes from the place you actually stay, and ask whether your quoted day pass covers a private call or only shared seating."
+  },
+  {
+    "path": "bangalore-coworking-guide.html",
+    "primary_source_urls": [
+      "https://wework.co.in/bangalore/hebbal/manyata-redwood/",
+      "https://wework.co.in/bangalore/hebbal/embassy-one/"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "If your meetings are at Manyata Tech Park or near Bellary Road, check the exact building entrance and visitor registration procedure before measuring either route. Ask both locations whether a meeting room must be purchased separately and include it in the daily amount only when required."
+  },
+  {
+    "path": "boston-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.wework.com/buildings/one-seaport-square--boston--MA",
+      "https://www.wework.com/buildings/501-boylston-st--boston--MA"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "For Seaport and Back Bay, compare a desk quote after adding the actual return journey from your lodging. If your agenda includes a workshop rather than solo work, ask for the separate classroom or meeting-room quote before assuming a day pass covers it."
+  },
+  {
+    "path": "budapest-coworking-guide.html",
+    "primary_source_urls": [
+      "https://kaptarbudapest.hu/en/short-term-coworking/",
+      "https://budapest.impacthub.net/memberships/"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Estimate how many uninterrupted hours you need around the converted call time. Ask KAPTÁR whether the shorter ticket fits that session and compare it with Impact Hub’s daily pass after confirming tax treatment and evening or holiday access."
+  },
+  {
+    "path": "chicago-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.wework.com/buildings/167-north-green-street--chicago--IL",
+      "https://www.wework.com/buildings/515-n-state--chicago--IL"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Set aside the actual building-entry time for each venue separately from the street-to-street trip. If a call needs a presentation screen, ask whether meeting-room time is an extra item, then include its confirmed daily charge in your cost comparison."
+  },
+  {
+    "path": "colombo-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.hatch.lk/locations/colombo",
+      "https://www.hub9.space/locations/nest"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Ask Hatch about hot-desk admission for your planned date, and ask Nest which hours apply to a day-pass visitor rather than a member. If either needs a longer paid commitment, compare the same number of workdays and obtain a written quote instead of assuming daily access."
+  },
+  {
+    "path": "copenhagen-coworking-guide.html",
+    "primary_source_urls": [
+      "https://republikken.net/day-pass/",
+      "https://talentgarden.com/en/coworking/copenhagen"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Ask Republikken whether the applicable seasonal reception hours overlap the converted meeting. Ask Talent Garden whether an occasional-use option exists; if the only offer is monthly, spread its confirmed total over your actual planned workdays before comparing with a drop-in quote."
+  },
+  {
+    "path": "dhaka-coworking-guide.html",
+    "primary_source_urls": [
+      "https://moarbd.com/pages/moar-dhanmondi-27",
+      "https://moarbd.com/pages/moar-gulshan-link"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Although both pages display an all-locations pass, confirm whether one purchase covers your intended branch and booking date or whether separate reservations apply. Compare your measured routes to the two floors, including time for building entry if it materially affects the meeting."
+  },
+  {
+    "path": "helsinki-coworking-guide.html",
+    "primary_source_urls": [
+      "https://wonderlandwork.fi/en/helsinki-wonderland-vallila/",
+      "https://mow.fi/en/coworking-solutions/"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Check where reception is staffed and whether a late call can continue after reception closes. Ask MOW for the daily quote and Wonderland for its own day-pass terms using the same dates; a membership-only access promise does not establish visitor access."
+  },
+  {
+    "path": "istanbul-coworking-guide.html",
+    "primary_source_urls": [
+      "https://kolektifhouse.co/en/locations/sishane",
+      "https://kolektifhouse.co/en/locations/aksoy-plaza"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Before comparing commute costs between Şişhane and Maslak, ask if either membership is available for the short stay you are planning. Do not fill the daily desk field using a membership sticker price; obtain an eligible total and divide it by the planned number of usable workdays if appropriate."
+  },
+  {
+    "path": "montreal-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.wework.com/buildings/1010-sainte-catherine-ouest--montreal--QC",
+      "https://www.wework.com/buildings/place-ville-marie--montreal--QC"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Check the actual entrance and floor used for day-pass visitors at both downtown addresses. For a team meeting, ask whether any presentation or enclosed meeting space is included; enter only the confirmed per-day total and the route you would really use."
+  },
+  {
+    "path": "mumbai-coworking-guide.html",
+    "primary_source_urls": [
+      "https://wework.co.in/mumbai/bkc/enam-sambhav/",
+      "https://wework.co.in/mumbai/goregaon/nesco-it-park/"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Decide whether your accommodation makes BKC or Goregaon East the more practical workday. Ask each centre about visitor registration and any separate room charge for the converted call, then measure each exact return route instead of relying on a generic Mumbai commute estimate."
+  },
+  {
+    "path": "new-delhi-coworking-guide.html",
+    "primary_source_urls": [
+      "https://wework.co.in/delhi/aerocity/worldmark-6/",
+      "https://wework.co.in/delhi/malviya-nagar/eldeco-centre/"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "If you plan to work around a flight, confirm Worldmark’s visitor hours against the converted call time and your arrival. Ask Eldeco what short-term access is actually permitted before entering a desk price; an access plan is not proof of one-day availability."
+  },
+  {
+    "path": "oslo-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.regus.com/en/no/536",
+      "https://www.houseofbusiness.com/en/locations/akersgata/"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Ask separately about short-stay entry in the Akersgata building and whether Regus daily coworking covers your local call time. Compare confirmed short-stay offers only; private-office or dedicated-member hours are not automatically valid for day visitors."
+  },
+  {
+    "path": "prague-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.impacthub.cz/en/praha/",
+      "https://www.worklounge.com/en/locations/forum-karlin"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Convert your meeting before requesting a quote: if it ends near or after reception, ask whether the day product allows you to finish the call. Confirm weekday or holiday access and compare the tax-inclusive total in one currency."
+  },
+  {
+    "path": "reykjavik-coworking-guide.html",
+    "primary_source_urls": [
+      "https://atwork.is/en/locations/laugavegur-13",
+      "https://atwork.is/en/locations/laugavegur-27"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "For a few workdays in Reykjavík, ask at both addresses whether an occasional arrangement exists at all. If not, compare only suitable documented alternatives; do not invent a drop-in charge from an advertised monthly membership or assume comparable workspace capacity."
+  },
+  {
+    "path": "seattle-coworking-guide.html",
+    "primary_source_urls": [
+      "https://www.wework.com/buildings/1201-3rd-ave--seattle--WA",
+      "https://www.wework.com/buildings/holyoke-building--seattle--WA"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "For either downtown address, allow time for the actual building entry and elevator trip when measuring one-way minutes. Confirm whether a booked desk covers your call setup and whether a private meeting room adds to the daily quote."
+  },
+  {
+    "path": "stockholm-coworking-guide.html",
+    "primary_source_urls": [
+      "https://unitedspaces.com/sv/workspace/drottninggatan-33",
+      "https://unitedspaces.com/sv/workspace/kungsgatan-37"
+    ],
+    "additional_address_source_urls": [],
+    "checked_date": "2027-01-02",
+    "planner_question": "Ask both venues whether a day-pass visitor can reliably use an appropriate shared seat and whether your local call ends within reception hours. If one quoted product is for lounge access rather than an assigned desk, compare comparable access before putting the two prices into the planner."
+  },
+  {
+    "path": "zurich-coworking-guide.html",
+    "primary_source_urls": [
+      "https://zurich.impacthub.ch/en/what-we-do/coworking-community/daypass/",
+      "https://www.citizenspace.ch/en/tagesticket"
+    ],
+    "additional_address_source_urls": [
+      "https://zurich.impacthub.ch/en/about-us/locations/colab-auer-co/"
+    ],
+    "checked_date": "2027-01-02",
+    "planner_question": "Confirm which hours apply to an open-workspace day pass at Colab and whether the Citizen Space ticket includes the entry method you can use. Compare the amount including applicable tax and any necessary room fees, never the 24-hour member terms assumed for a visitor."
+  }
+]
